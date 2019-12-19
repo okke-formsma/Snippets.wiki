@@ -9,6 +9,8 @@ Interesting in it's design is that it's not using a matrix scan but uses the 28?
 
 It uses a battery holder instead of Mitosis' funky two-pcb-stack.
 
+See the build log for more information: https://hackaday.io/project/160610-redox-keyboard/log/157837-redox-codename-ultron-pt14
+
 # Key layout
 I make most mistakes typing with the numbers row. I think I don't need the 4th row when making smart use of layers. 
 
