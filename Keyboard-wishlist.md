@@ -1,3 +1,11 @@
+# Trackpoint
+labret between YU keys https://github.com/alonswartz/trackpoint/blob/master/README.md
+
+capacitive touch sensor on labret to toggle mouse layer
+
+- http://ww1.microchip.com/downloads/en/DeviceDoc/AN2934-Capacitive-Touch-Sensor-Design-Guide-00002934A.pdf
+- https://www.instructables.com/id/How-To-Use-Touch-Sensors-With-Arduino/
+
 # Wireless
 ## Mitosis 
 [Mitosis](https://github.com/reversebias/mitosis-hardware) pioneered the QMK wireless functionality.
